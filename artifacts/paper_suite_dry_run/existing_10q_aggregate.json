@@ -1,0 +1,312 @@
+{
+  "n_summary_files": 1,
+  "methods": {
+    "ours_importance": {
+      "n_runs": 1,
+      "total_correct": 6,
+      "total_records": 10,
+      "pooled_accuracy": 0.6,
+      "total_truncated": 4,
+      "accuracy_by_run": {
+        "n": 1,
+        "mean": 0.6,
+        "std": 0.0,
+        "min": 0.6,
+        "max": 0.6
+      },
+      "truncation_rate_by_run": {
+        "n": 1,
+        "mean": 0.4,
+        "std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "avg_output_length_by_run": {
+        "n": 1,
+        "mean": 5977.2,
+        "std": 0.0,
+        "min": 5977.2,
+        "max": 5977.2
+      },
+      "elapsed_sec_by_run": {
+        "n": 1,
+        "mean": 2836.351707458496,
+        "std": 0.0,
+        "min": 2836.351707458496,
+        "max": 2836.351707458496
+      },
+      "recorded_elapsed_sec_by_run": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "logical_kv_last_mb_by_run": {
+        "n": 1,
+        "mean": 348.107421875,
+        "std": 0.0,
+        "min": 348.107421875,
+        "max": 348.107421875
+      },
+      "logical_kv_peak_mb_by_run": {
+        "n": 1,
+        "mean": 348.46875,
+        "std": 0.0,
+        "min": 348.46875,
+        "max": 348.46875
+      },
+      "budget_mb_by_run": {
+        "n": 1,
+        "mean": 348.1599999999999,
+        "std": 0.0,
+        "min": 348.1599999999999,
+        "max": 348.1599999999999
+      },
+      "high_uncertainty_rate_by_run": {
+        "n": 1,
+        "mean": 0.001388610051529144,
+        "std": 0.0,
+        "min": 0.001388610051529144,
+        "max": 0.001388610051529144
+      },
+      "runs": [
+        {
+          "seed": null,
+          "accuracy": 0.6,
+          "correct": 6,
+          "n_records": 10,
+          "n_truncated": 4,
+          "elapsed_sec": 2836.351707458496,
+          "total_recorded_elapsed_sec": null,
+          "logical_kv_last_mb": 348.107421875,
+          "logical_kv_peak_mb": 348.46875,
+          "budget_mb": 348.1599999999999
+        }
+      ]
+    },
+    "pmkvq_time": {
+      "n_runs": 1,
+      "total_correct": 5,
+      "total_records": 10,
+      "pooled_accuracy": 0.5,
+      "total_truncated": 4,
+      "accuracy_by_run": {
+        "n": 1,
+        "mean": 0.5,
+        "std": 0.0,
+        "min": 0.5,
+        "max": 0.5
+      },
+      "truncation_rate_by_run": {
+        "n": 1,
+        "mean": 0.4,
+        "std": 0.0,
+        "min": 0.4,
+        "max": 0.4
+      },
+      "avg_output_length_by_run": {
+        "n": 1,
+        "mean": 5980.6,
+        "std": 0.0,
+        "min": 5980.6,
+        "max": 5980.6
+      },
+      "elapsed_sec_by_run": {
+        "n": 1,
+        "mean": 2016.8983962535858,
+        "std": 0.0,
+        "min": 2016.8983962535858,
+        "max": 2016.8983962535858
+      },
+      "recorded_elapsed_sec_by_run": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "logical_kv_last_mb_by_run": {
+        "n": 1,
+        "mean": 291.28125,
+        "std": 0.0,
+        "min": 291.28125,
+        "max": 291.28125
+      },
+      "logical_kv_peak_mb_by_run": {
+        "n": 1,
+        "mean": 348.4375,
+        "std": 0.0,
+        "min": 348.4375,
+        "max": 348.4375
+      },
+      "budget_mb_by_run": {
+        "n": 1,
+        "mean": 348.1599999999999,
+        "std": 0.0,
+        "min": 348.1599999999999,
+        "max": 348.1599999999999
+      },
+      "high_uncertainty_rate_by_run": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "runs": [
+        {
+          "seed": null,
+          "accuracy": 0.5,
+          "correct": 5,
+          "n_records": 10,
+          "n_truncated": 4,
+          "elapsed_sec": 2016.8983962535858,
+          "total_recorded_elapsed_sec": null,
+          "logical_kv_last_mb": 291.28125,
+          "logical_kv_peak_mb": 348.4375,
+          "budget_mb": 348.1599999999999
+        }
+      ]
+    }
+  },
+  "paired_comparison": {
+    "baseline_label": "pmkvq_time",
+    "ours_label": "ours_importance",
+    "n_paired_experiments": 1,
+    "pooled_outcomes": {
+      "both_correct": 4,
+      "both_wrong": 3,
+      "ours_wins": 2,
+      "baseline_wins": 1,
+      "n_pairs": 10,
+      "net_wins": 1,
+      "exact_mcnemar_p_two_sided": 1.0,
+      "discordant_pairs": 3
+    },
+    "accuracy_delta_by_experiment": {
+      "n": 1,
+      "mean": 0.09999999999999998,
+      "std": 0.0,
+      "min": 0.09999999999999998,
+      "max": 0.09999999999999998
+    },
+    "elapsed_overhead_percent_by_experiment": {
+      "n": 1,
+      "mean": 40.62937987987174,
+      "std": 0.0,
+      "min": 40.62937987987174,
+      "max": 40.62937987987174
+    },
+    "experiments": [
+      {
+        "source": "C:\\Users\\11965\\Desktop\\fsdownload\\aime2024_final_prefix_compare_scale085_10q_8192_summary.json",
+        "seed": null,
+        "baseline_accuracy": 0.5,
+        "ours_accuracy": 0.6,
+        "accuracy_delta": 0.09999999999999998,
+        "outcomes": {
+          "both_correct": 4,
+          "both_wrong": 3,
+          "ours_wins": 2,
+          "baseline_wins": 1,
+          "n_pairs": 10,
+          "net_wins": 1
+        }
+      }
+    ],
+    "per_question": {
+      "aime_2024_I.1.0": {
+        "both_correct": 1,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 1,
+        "net_wins": 0
+      },
+      "aime_2024_I.2.0": {
+        "both_correct": 1,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 1,
+        "net_wins": 0
+      },
+      "aime_2024_I.3.0": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 1,
+        "n_pairs": 1,
+        "net_wins": -1
+      },
+      "aime_2024_I.4.0": {
+        "both_correct": 1,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 1,
+        "net_wins": 0
+      },
+      "aime_2024_I.5.0": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "ours_wins": 1,
+        "baseline_wins": 0,
+        "n_pairs": 1,
+        "net_wins": 1
+      },
+      "aime_2024_I.6.0": {
+        "both_correct": 1,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 1,
+        "net_wins": 0
+      },
+      "aime_2024_I.7.0": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "ours_wins": 1,
+        "baseline_wins": 0,
+        "n_pairs": 1,
+        "net_wins": 1
+      },
+      "aime_2024_I.8.0": {
+        "both_correct": 0,
+        "both_wrong": 1,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 1,
+        "net_wins": 0
+      },
+      "aime_2024_I.9.0": {
+        "both_correct": 0,
+        "both_wrong": 1,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 1,
+        "net_wins": 0
+      },
+      "aime_2024_I.10.0": {
+        "both_correct": 0,
+        "both_wrong": 1,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 1,
+        "net_wins": 0
+      }
+    }
+  },
+  "claim_guidance": {
+    "supported": "At the same PM-KVQ per-layer budget upper bounds, the importance-aware schedule can improve Long-CoT accuracy.",
+    "do_not_claim_from_this_experiment": [
+      "lower actual memory",
+      "faster inference",
+      "uncertainty-gate benefit without an uncertainty ablation"
+    ]
+  },
+  "source_summaries": [
+    "C:\\Users\\11965\\Desktop\\fsdownload\\aime2024_final_prefix_compare_scale085_10q_8192_summary.json"
+  ]
+}

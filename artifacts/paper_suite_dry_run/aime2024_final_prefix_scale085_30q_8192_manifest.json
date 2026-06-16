@@ -1,0 +1,53 @@
+{
+  "experiment_name": "aime2024_final_prefix_scale085_30q_8192",
+  "paper_configuration": {
+    "comparison": "same PM-KVQ rep_scales and scaled per-layer kv_budgets",
+    "ours_policy": "importance",
+    "generated_protection_mode": "soft",
+    "generated_protection_scope": "prefix",
+    "importance_block_size": 32,
+    "protected_prompt_tokens": -1,
+    "protected_generated_candidate_tokens": 256,
+    "generated_protection_keep_ratio": 0.25,
+    "generated_protection_min_k_bits": 8,
+    "generated_protection_min_v_bits": 8,
+    "ours_min_k_bits": 4,
+    "ours_min_v_bits": 4,
+    "ours_max_kv_bit_gap": 1,
+    "baseline_min_k_bits": 2,
+    "baseline_min_v_bits": 2
+  },
+  "arguments": {
+    "model_path": "/root/autodl-tmp/DeepSeek-R1-Distill-Llama-8B",
+    "output_dir": "artifacts/paper_suite_dry_run",
+    "rep_scales": "/root/autodl-tmp/rep_scales_results.pt",
+    "kv_budgets": "/root/autodl-tmp/memory_allocation.pt",
+    "experiment_name": "aime2024_final_prefix_scale085_30q_8192",
+    "seeds": "0,2",
+    "benchmark": "aime",
+    "version": "2024",
+    "start": 0,
+    "end": 30,
+    "n_responses": 1,
+    "backend": "fake",
+    "budget_scale": 0.085,
+    "max_new_tokens": 8192,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "torch_dtype": "bfloat16",
+    "no_sample": false,
+    "trust_remote_code": true,
+    "no_force_eager_attention": false,
+    "resume": true,
+    "continue_on_error": false,
+    "dry_run": true
+  },
+  "summary_paths": [
+    "C:\\Users\\11965\\Desktop\\PM-KVQ-main\uff08final\uff09\\artifacts\\paper_suite_dry_run\\aime2024_final_prefix_scale085_30q_8192_seed0_summary.json",
+    "C:\\Users\\11965\\Desktop\\PM-KVQ-main\uff08final\uff09\\artifacts\\paper_suite_dry_run\\aime2024_final_prefix_scale085_30q_8192_seed2_summary.json"
+  ],
+  "commands": [
+    "'C:\\Users\\11965\\tf24_env\\Scripts\\python.exe' 'C:\\Users\\11965\\Desktop\\PM-KVQ-main\uff08final\uff09\\scripts\\smoke_pmkvq_compare.py' --model_path /root/autodl-tmp/DeepSeek-R1-Distill-Llama-8B --output_path 'C:\\Users\\11965\\Desktop\\PM-KVQ-main\uff08final\uff09\\artifacts\\paper_suite_dry_run\\aime2024_final_prefix_scale085_30q_8192_seed0.json' --benchmark aime --version 2024 --seed 0 --start 0 --end 30 --n_responses 1 --backend fake --rep_scales /root/autodl-tmp/rep_scales_results.pt --kv_budgets /root/autodl-tmp/memory_allocation.pt --budget_scale 0.085 --n_sink_token 1 --n_sink_token_bits 16 --n_window_token 128 --n_window_token_bits 16 --n_init_kv_bits 16 --generated_protection_mode soft --generated_protection_scope prefix --generated_protection_keep_ratio 0.25 --importance_block_size 32 --ours_protected_prompt_tokens -1 --ours_protected_generated_tokens 256 --generated_protection_min_k_bits 8 --generated_protection_min_v_bits 8 --ours_min_k_bits 4 --ours_min_v_bits 4 --ours_max_kv_bit_gap 1 --baseline_min_k_bits 2 --baseline_min_v_bits 2 --max_new_tokens 8192 --temperature 0.6 --top_p 0.95 --torch_dtype bfloat16 --resume --trust_remote_code",
+    "'C:\\Users\\11965\\tf24_env\\Scripts\\python.exe' 'C:\\Users\\11965\\Desktop\\PM-KVQ-main\uff08final\uff09\\scripts\\smoke_pmkvq_compare.py' --model_path /root/autodl-tmp/DeepSeek-R1-Distill-Llama-8B --output_path 'C:\\Users\\11965\\Desktop\\PM-KVQ-main\uff08final\uff09\\artifacts\\paper_suite_dry_run\\aime2024_final_prefix_scale085_30q_8192_seed2.json' --benchmark aime --version 2024 --seed 2 --start 0 --end 30 --n_responses 1 --backend fake --rep_scales /root/autodl-tmp/rep_scales_results.pt --kv_budgets /root/autodl-tmp/memory_allocation.pt --budget_scale 0.085 --n_sink_token 1 --n_sink_token_bits 16 --n_window_token 128 --n_window_token_bits 16 --n_init_kv_bits 16 --generated_protection_mode soft --generated_protection_scope prefix --generated_protection_keep_ratio 0.25 --importance_block_size 32 --ours_protected_prompt_tokens -1 --ours_protected_generated_tokens 256 --generated_protection_min_k_bits 8 --generated_protection_min_v_bits 8 --ours_min_k_bits 4 --ours_min_v_bits 4 --ours_max_kv_bit_gap 1 --baseline_min_k_bits 2 --baseline_min_v_bits 2 --max_new_tokens 8192 --temperature 0.6 --top_p 0.95 --torch_dtype bfloat16 --resume --trust_remote_code"
+  ]
+}

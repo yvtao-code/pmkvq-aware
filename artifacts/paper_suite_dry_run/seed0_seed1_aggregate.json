@@ -1,0 +1,522 @@
+{
+  "n_summary_files": 2,
+  "methods": {
+    "ours_importance": {
+      "n_runs": 2,
+      "n_resumed_runs": 0,
+      "total_correct": 21,
+      "total_records": 60,
+      "pooled_accuracy": 0.35,
+      "total_truncated": 42,
+      "accuracy_by_run": {
+        "n": 2,
+        "mean": 0.35,
+        "std": 0.02357022603955158,
+        "min": 0.3333333333333333,
+        "max": 0.36666666666666664
+      },
+      "truncation_rate_by_run": {
+        "n": 2,
+        "mean": 0.7,
+        "std": 0.0,
+        "min": 0.7,
+        "max": 0.7
+      },
+      "avg_output_length_by_run": {
+        "n": 2,
+        "mean": 7083.033333333333,
+        "std": 109.9315342484683,
+        "min": 7005.3,
+        "max": 7160.766666666666
+      },
+      "elapsed_sec_by_run": {
+        "n": 2,
+        "mean": 10414.384010791779,
+        "std": 336.02874345791116,
+        "min": 10176.775807619095,
+        "max": 10651.992213964462
+      },
+      "recorded_elapsed_sec_by_run": {
+        "n": 2,
+        "mean": 10414.384010791779,
+        "std": 336.02874345791116,
+        "min": 10176.775807619095,
+        "max": 10651.992213964462
+      },
+      "logical_kv_last_mb_by_run": {
+        "n": 2,
+        "mean": 348.18505859375,
+        "std": 0.039360436062141804,
+        "min": 348.1572265625,
+        "max": 348.212890625
+      },
+      "logical_kv_peak_mb_by_run": {
+        "n": 2,
+        "mean": 348.46875,
+        "std": 0.0,
+        "min": 348.46875,
+        "max": 348.46875
+      },
+      "budget_mb_by_run": {
+        "n": 2,
+        "mean": 348.1599999999999,
+        "std": 0.0,
+        "min": 348.1599999999999,
+        "max": 348.1599999999999
+      },
+      "high_uncertainty_rate_by_run": {
+        "n": 2,
+        "mean": 0.0006103515625,
+        "std": 0.0005179004745018658,
+        "min": 0.000244140625,
+        "max": 0.0009765625
+      },
+      "runs": [
+        {
+          "seed": 0,
+          "accuracy": 0.36666666666666664,
+          "correct": 11,
+          "n_records": 30,
+          "n_truncated": 21,
+          "elapsed_sec": 10652.141824960709,
+          "total_recorded_elapsed_sec": 10651.992213964462,
+          "logical_kv_last_mb": 348.1572265625,
+          "logical_kv_peak_mb": 348.46875,
+          "budget_mb": 348.1599999999999,
+          "resumed_from_records": 0,
+          "stats_partial_due_to_resume": false
+        },
+        {
+          "seed": 1,
+          "accuracy": 0.3333333333333333,
+          "correct": 10,
+          "n_records": 30,
+          "n_truncated": 21,
+          "elapsed_sec": 10176.924890518188,
+          "total_recorded_elapsed_sec": 10176.775807619095,
+          "logical_kv_last_mb": 348.212890625,
+          "logical_kv_peak_mb": 348.46875,
+          "budget_mb": 348.1599999999999,
+          "resumed_from_records": 0,
+          "stats_partial_due_to_resume": false
+        }
+      ]
+    },
+    "pmkvq_time": {
+      "n_runs": 2,
+      "n_resumed_runs": 1,
+      "total_correct": 18,
+      "total_records": 60,
+      "pooled_accuracy": 0.3,
+      "total_truncated": 39,
+      "accuracy_by_run": {
+        "n": 2,
+        "mean": 0.3,
+        "std": 0.04714045207910316,
+        "min": 0.26666666666666666,
+        "max": 0.3333333333333333
+      },
+      "truncation_rate_by_run": {
+        "n": 2,
+        "mean": 0.6499999999999999,
+        "std": 0.02357022603955158,
+        "min": 0.6333333333333333,
+        "max": 0.6666666666666666
+      },
+      "avg_output_length_by_run": {
+        "n": 2,
+        "mean": 6975.15,
+        "std": 228.27763919305687,
+        "min": 6813.733333333334,
+        "max": 7136.566666666667
+      },
+      "elapsed_sec_by_run": {
+        "n": 2,
+        "mean": 7172.650603532791,
+        "std": 306.58707962654034,
+        "min": 6955.860800504684,
+        "max": 7389.440406560898
+      },
+      "recorded_elapsed_sec_by_run": {
+        "n": 2,
+        "mean": 7172.650603532791,
+        "std": 306.58707962654034,
+        "min": 6955.860800504684,
+        "max": 7389.440406560898
+      },
+      "logical_kv_last_mb_by_run": {
+        "n": 1,
+        "mean": 298.03125,
+        "std": 0.0,
+        "min": 298.03125,
+        "max": 298.03125
+      },
+      "logical_kv_peak_mb_by_run": {
+        "n": 1,
+        "mean": 348.4375,
+        "std": 0.0,
+        "min": 348.4375,
+        "max": 348.4375
+      },
+      "budget_mb_by_run": {
+        "n": 2,
+        "mean": 348.1599999999999,
+        "std": 0.0,
+        "min": 348.1599999999999,
+        "max": 348.1599999999999
+      },
+      "high_uncertainty_rate_by_run": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "min": null,
+        "max": null
+      },
+      "runs": [
+        {
+          "seed": 0,
+          "accuracy": 0.26666666666666666,
+          "correct": 8,
+          "n_records": 30,
+          "n_truncated": 20,
+          "elapsed_sec": 7389.589466571808,
+          "total_recorded_elapsed_sec": 7389.440406560898,
+          "logical_kv_last_mb": 298.03125,
+          "logical_kv_peak_mb": 348.4375,
+          "budget_mb": 348.1599999999999,
+          "resumed_from_records": 0,
+          "stats_partial_due_to_resume": false
+        },
+        {
+          "seed": 1,
+          "accuracy": 0.3333333333333333,
+          "correct": 10,
+          "n_records": 30,
+          "n_truncated": 19,
+          "elapsed_sec": 2046.3560874462128,
+          "total_recorded_elapsed_sec": 6955.860800504684,
+          "logical_kv_last_mb": 298.03125,
+          "logical_kv_peak_mb": 348.4375,
+          "budget_mb": 348.1599999999999,
+          "resumed_from_records": 22,
+          "stats_partial_due_to_resume": true
+        }
+      ]
+    }
+  },
+  "paired_comparison": {
+    "baseline_label": "pmkvq_time",
+    "ours_label": "ours_importance",
+    "n_paired_experiments": 2,
+    "pooled_outcomes": {
+      "both_correct": 16,
+      "both_wrong": 37,
+      "ours_wins": 5,
+      "baseline_wins": 2,
+      "n_pairs": 60,
+      "net_wins": 3,
+      "exact_mcnemar_p_two_sided": 0.453125,
+      "discordant_pairs": 7
+    },
+    "accuracy_delta_by_experiment": {
+      "n": 2,
+      "mean": 0.04999999999999999,
+      "std": 0.07071067811865474,
+      "min": 0.0,
+      "max": 0.09999999999999998
+    },
+    "elapsed_overhead_percent_by_experiment": {
+      "n": 2,
+      "mean": 45.22829681068107,
+      "std": 1.52276273532024,
+      "min": 44.15154095439795,
+      "max": 46.30505266696419
+    },
+    "experiments": [
+      {
+        "source": "C:\\Users\\11965\\Desktop\\fsdownload\\aime2024_final_prefix_scale085_30q_8192_seed0_summary.json",
+        "seed": 0,
+        "baseline_accuracy": 0.26666666666666666,
+        "ours_accuracy": 0.36666666666666664,
+        "accuracy_delta": 0.09999999999999998,
+        "outcomes": {
+          "both_correct": 7,
+          "both_wrong": 18,
+          "ours_wins": 4,
+          "baseline_wins": 1,
+          "n_pairs": 30,
+          "net_wins": 3
+        }
+      },
+      {
+        "source": "C:\\Users\\11965\\Desktop\\fsdownload\\aime2024_final_prefix_scale085_30q_8192_seed1_summary.json",
+        "seed": 1,
+        "baseline_accuracy": 0.3333333333333333,
+        "ours_accuracy": 0.3333333333333333,
+        "accuracy_delta": 0.0,
+        "outcomes": {
+          "both_correct": 9,
+          "both_wrong": 19,
+          "ours_wins": 1,
+          "baseline_wins": 1,
+          "n_pairs": 30,
+          "net_wins": 0
+        }
+      }
+    ],
+    "per_question": {
+      "aime_2024_I.1.0": {
+        "both_correct": 2,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.1.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.2.0": {
+        "both_correct": 2,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.2.0": {
+        "both_correct": 0,
+        "both_wrong": 1,
+        "ours_wins": 0,
+        "baseline_wins": 1,
+        "n_pairs": 2,
+        "net_wins": -1
+      },
+      "aime_2024_I.3.0": {
+        "both_correct": 1,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 1,
+        "n_pairs": 2,
+        "net_wins": -1
+      },
+      "aime_2024_II.3.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.4.0": {
+        "both_correct": 2,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.4.0": {
+        "both_correct": 2,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.5.0": {
+        "both_correct": 0,
+        "both_wrong": 0,
+        "ours_wins": 2,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 2
+      },
+      "aime_2024_II.5.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.6.0": {
+        "both_correct": 2,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.6.0": {
+        "both_correct": 1,
+        "both_wrong": 1,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.7.0": {
+        "both_correct": 1,
+        "both_wrong": 0,
+        "ours_wins": 1,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 1
+      },
+      "aime_2024_II.7.0": {
+        "both_correct": 0,
+        "both_wrong": 1,
+        "ours_wins": 1,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 1
+      },
+      "aime_2024_I.8.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.8.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.9.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.9.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.10.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.10.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.11.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.11.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.12.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.12.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.13.0": {
+        "both_correct": 1,
+        "both_wrong": 1,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.13.0": {
+        "both_correct": 2,
+        "both_wrong": 0,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.14.0": {
+        "both_correct": 0,
+        "both_wrong": 1,
+        "ours_wins": 1,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 1
+      },
+      "aime_2024_II.14.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_I.15.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      },
+      "aime_2024_II.15.0": {
+        "both_correct": 0,
+        "both_wrong": 2,
+        "ours_wins": 0,
+        "baseline_wins": 0,
+        "n_pairs": 2,
+        "net_wins": 0
+      }
+    }
+  },
+  "claim_guidance": {
+    "supported": "At the same PM-KVQ per-layer budget upper bounds, the importance-aware schedule can improve Long-CoT accuracy.",
+    "do_not_claim_from_this_experiment": [
+      "lower actual memory",
+      "faster inference",
+      "uncertainty-gate benefit without an uncertainty ablation"
+    ]
+  },
+  "source_summaries": [
+    "C:\\Users\\11965\\Desktop\\fsdownload\\aime2024_final_prefix_scale085_30q_8192_seed0_summary.json",
+    "C:\\Users\\11965\\Desktop\\fsdownload\\aime2024_final_prefix_scale085_30q_8192_seed1_summary.json"
+  ]
+}
